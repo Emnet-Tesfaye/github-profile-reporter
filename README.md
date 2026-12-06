@@ -179,7 +179,7 @@ Total stars in shown repositories: 269721
 Most starred shown repository: linux
 
 Report attempt finished.
-```
+
 
 Missing-user result:
 
